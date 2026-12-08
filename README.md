@@ -3,9 +3,15 @@
 ## Authors
 * Sébastien Castineira Castro (Master student in xxx at University of Bern)
 * Tobias Müllner (Master student in Atmospheric and Climate Science at ETH Zurich)
-## Context/Descriptions
+## Descriptions
+In this project, we investigated the impact of Icelandic volcanic eruptions on the European climate.  
+To this end, we performed composite analyses of surface temperature and sea-level pressure using the ModE-RA paleoreanalysis. The analyses were conducted over a period of one to six months following the eruption, and the anomalies were compared to a local 30-year pre-event climatology. These analyses were performed for two volcano types (explosive and effusive) and different eruption magnitudes (VEI ≥ 3 and VEI ≥ 4) to better understand their effects.   
+The impact on temperature was assessed using an area-weighted mean (across Europe: 35–70° N, 10° W–40° E). Changes in sea-level pressure were assessed using the station-based NAO index (Azores – Iceland).     
+To test for statistical significance, Monte Carlo simulations were performed using 2,000 random pseudo-composites. This was done to preserve the distribution of eruption start months.
 ## Purpose
+This project was completed as part of the "Climatology III (Climate variability and change)" course at the University of Bern during the fall semester of 2026. The results were presented during a poster session. 
 ## Contents
+
 ## Contacts
 * Sébastien Castineira Castro:  
   sebastien.castineiracastro@students.unibe.ch
