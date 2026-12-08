@@ -11,7 +11,10 @@ To test for statistical significance, Monte Carlo simulations were performed usi
 ## Purpose
 This project was completed as part of the "Climatology III (Climate variability and change)" course at the University of Bern during the fall semester of 2026. The results were presented during a poster session. 
 ## Contents
-
+This repository contains the data as well as the evaluation and analysis of our work.  
+* The "Data" folder contains information on the volcanic eruptions we used for our analysis. 
+* The "Outputs" folder contains the results, which can also be found on the poster. It also includes additional plots and evaluations that were generated. 
+* The "Scripts" folder contains all the Python code used to evaluate and visualize the data.
 ## Contacts
 * Sébastien Castineira Castro:  
   sebastien.castineiracastro@students.unibe.ch
