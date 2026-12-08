@@ -1,8 +1,8 @@
 # Influence of Icelandic eruptions on European climate 
 
 ## Authors
-* Sébastien Castineira Castro
-* Tobias Müllner
+* Sébastien Castineira Castro (Master student in xxx at University of Bern)
+* Tobias Müllner (Master student in Atmospheric and Climate Science at ETH Zurich)
 ## Context/ descriptons
 ## when created
 ## What it contains (wen nötig mit Anleitung)
