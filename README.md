@@ -9,7 +9,7 @@
 ## Contacts
 * Sébastien Castineira Castro:  
   sebastien.castineiracastro@students.unibe.ch
-* Tobias Müllner:
+* Tobias Müllner:  
   tobias.muellner@students.unibe.ch  
   tmuellner@student.ethz.ch
 ## License
