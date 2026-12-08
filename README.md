@@ -7,7 +7,7 @@
 ## when created
 ## What it contains (wen nötig mit Anleitung)
 ## Contacts
-* Sébastien Castineira Castro
+* Sébastien Castineira Castro:  
   asd
 * Tobias Müllner
 ## License
