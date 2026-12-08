@@ -1,7 +1,7 @@
 # Influence of Icelandic eruptions on European climate 
 
 ## Authors
-* Sébastien Castineira Castro (Master student in xxx at University of Bern)
+* Sébastien Castineira Castro (Master student in Climate Science at University of Bern)
 * Tobias Müllner (Master student in Atmospheric and Climate Science at ETH Zurich)
 ## Descriptions
 In this project, we investigated the impact of Icelandic volcanic eruptions on the European climate.  
@@ -12,9 +12,17 @@ To test for statistical significance, Monte Carlo simulations were performed usi
 This project was completed as part of the "Climatology III (Climate variability and change)" course at the University of Bern during the fall semester of 2026. The results were presented during a poster session. 
 ## Contents
 This repository contains the data as well as the evaluation and analysis of our work.  
-* The "Data" folder contains information on the volcanic eruptions we used for our analysis. 
+* The "Data" folder contains the volcanic eruptions catalogue we used for our analysis. 
 * The "Outputs" folder contains the results, which can also be found on the poster. It also includes additional plots and evaluations that were generated. 
 * The "Scripts" folder contains all the Python code used to evaluate and visualize the data.
+## Reproducing the analysis
+* **Data:** the underlying climate data (the ModE-RA paleo-reanalysis) is not included because the files are too large for GitHub. To download ModE-RA, see Valler et al. (2024): https://doi.org/10.1038/s41597-023-02733-8. The two NetCDF files needed are:
+  - `ModE-RA_ensmean_temp2_abs_1420-2009.nc`
+  - `ModE-RA_ensmean_slp_abs_1420-2009.nc`
+  Place both files in the `data/` folder next to `icelandic_eruptions.csv`.
+* **Running the scripts:** Open each script and edit the `os.chdir(...)` line at the top so it points to your local copy of the repository root. The scripts can be run independently, except the two supplementary analyses, which must be run in this order:
+  1. `scripts/T2m_supplementary analyses.py`
+  2. `scripts/SLP_ supplementary analyses.py`
 ## Contacts
 * Sébastien Castineira Castro:  
   sebastien.castineiracastro@students.unibe.ch
