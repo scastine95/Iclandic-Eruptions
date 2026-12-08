@@ -1,4 +1,5 @@
-# Iclandic-Eruptions
+# Influence of Icelandic eruptions on European climate 
+
 
 Inhalt: 
 # Authors
