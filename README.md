@@ -3,9 +3,9 @@
 ## Authors
 * Sébastien Castineira Castro (Master student in xxx at University of Bern)
 * Tobias Müllner (Master student in Atmospheric and Climate Science at ETH Zurich)
-## Context/ descriptons
-## when created
-## What it contains (wen nötig mit Anleitung)
+## Context/Descriptions
+## Purpose
+## Contents
 ## Contacts
 * Sébastien Castineira Castro:  
   sebastien.castineiracastro@students.unibe.ch
