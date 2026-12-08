@@ -1,0 +1,38 @@
+volcano,start_year,start_month,start_yyyymm,end_year,end_month,end_yyyymm,duration_months,eruption_type,eruption_scenario,column_max_km,vei_raw,vei_min,vei_max,date_raw
+Bárðarbunga,1477,2,1477-02,1477,2,1477-02,1,Mixed,Largest known,,5-6,5,6,Feb 1477
+Hekla,1510,7,1510-07,1510,7,1510-07,1,Mixed,Moderate,,4,4,4,Jul 1510
+Hekla,1554,5,1554-05,1554,7,1554-07,3,Effusive,Small,,4,4,4,May – Jul 1554
+Katla,1580,8,1580-08,1580,8,1580-08,1,Explosive,Small,,3,3,3,Aug 1580
+Hekla,1597,1,1597-01,1597,6,1597-06,6,Mixed,Moderate,,4,4,4,Jan – Jun 1597
+Katla,1612,10,1612-10,1612,10,1612-10,1,Explosive,Small,,3,3,3,Oct 1612
+Katla,1625,9,1625-09,1625,9,1625-09,1,Explosive,Large,,4,4,4,Sep 1625
+Hekla,1636,5,1636-05,1637,6,1637-06,14,Mixed,Moderate,,4,4,4,May – Jun 1636/37
+Katla,1660,11,1660-11,1660,11,1660-11,1,Explosive,Moderate,,4,4,4,Nov 1660
+Hekla,1693,2,1693-02,1693,9,1693-09,8,Mixed,Moderate,,4,4,4,Feb – Sep 1693
+Bárðarbunga,1717,8,1717-08,1717,8,1717-08,1,Explosive,Moderate,,4,4,4,Aug 1717
+Katla,1721,5,1721-05,1721,5,1721-05,1,Explosive,Moderate,,4,4,4,May 1721
+Hekla,1725,4,1725-04,1725,4,1725-04,1,Effusive,Small,,1-2,1,2,Apr 1725
+Katla,1755,10,1755-10,1756,2,1756-02,5,Explosive,Large,,4-5,4,5,Oct – Feb 1755/56
+Hekla,1766,4,1766-04,1768,5,1768-05,26,Mixed,Moderate,,4,4,4,Apr – May 1766/68
+Grimsvötn (Laki),1783,6,1783-06,1784,6,1784-06,13,Effusive,Largest known,15.0,4,4,4,Jun 1783/84
+Bárðarbunga,1797,4,1797-04,1797,4,1797-04,1,Effusive,Moderate,,1,1,1,Apr 1797
+Katla,1823,6,1823-06,1823,7,1823-07,2,Explosive,Small,,3,3,3,Jun – Jul 1823
+Hekla,1845,9,1845-09,1846,4,1846-04,8,Mixed,Moderate,,4,4,4,Sep – Apr 1845/46
+Katla,1860,5,1860-05,1860,5,1860-05,1,Explosive,Small,,3,3,3,May 1860
+Bárðarbunga,1862,6,1862-06,1864,6,1864-06,25,Effusive,"Moderate, Large",,2,2,2,Jun 1862/64
+Grimsvötn,1873,1,1873-01,1873,8,1873-08,8,Explosive,"Moderate, Large",,4,4,4,Jan – Aug 1873
+Hekla,1878,2,1878-02,1878,4,1878-04,3,Effusive,Small,,1-2,1,2,Feb – Apr 1878
+Grimsvötn,1883,1,1883-01,1883,2,1883-02,2,Explosive,Small,,3,3,3,Jan - Feb 1883
+Grimsvötn,1903,5,1903-05,1904,5,1904-05,13,Explosive,"Moderate, Large",,4,4,4,May 1903/04
+Hekla,1913,4,1913-04,1913,5,1913-05,2,Effusive,Small,,1-2,1,2,Apr – May 1913
+Katla,1918,10,1918-10,1918,11,1918-11,2,Explosive,Large,14.0,4,4,4,Oct – Nov 1918
+Grimsvötn,1922,10,1922-10,1922,10,1922-10,1,Explosive,Moderate,10.0,4,4,4,Oct 1922
+Grimsvötn,1934,3,1934-03,1934,4,1934-04,2,Explosive,"Small, Moderate",13.0,4,4,4,Mar – Apr 1934
+Hekla,1947,3,1947-03,1948,4,1948-04,14,Mixed,Moderate,30.0,4,4,4,Mar – Apr 1947/48
+Hekla,1970,5,1970-05,1970,7,1970-07,3,Mixed,Small,16.0,3,3,3,May – Jul 1970
+Hekla,1980,8,1980-08,1980,8,1980-08,1,Mixed,Small,15.0,3,3,3,Aug 1980
+Hekla,1991,1,1991-01,1991,3,1991-03,3,Mixed,Small,12.0,3,3,3,Jan – Mar 1991
+Grimsvötn,1996,9,1996-09,1996,10,1996-10,2,Explosive,Moderate,6.0,3,3,3,Sep – Oct 1996
+Grimsvötn,1998,12,1998-12,1998,12,1998-12,1,Explosive,Moderate,10.0,4,4,4,Dec 1998
+Hekla,2000,2,2000-02,2000,3,2000-03,2,Mixed,Small,12.0,2,2,2,Feb – Mar 2000
+Grimsvötn,2004,11,2004-11,2004,11,2004-11,1,Explosive,Small,12.0,3,3,3,Nov 2004
